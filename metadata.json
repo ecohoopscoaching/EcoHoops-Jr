@@ -1,0 +1,8 @@
+{
+  "name": "EcoHoops Jr. Landing Page",
+  "description": "A high-energy, modern youth basketball landing page featuring glassmorphism, urban aesthetics, and progressive development methodologies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
